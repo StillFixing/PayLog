@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5.1",
-  "downloadUrl": "https://github.com/StillFixing/PayLog/releases/download/v1.5.1/PayLog.v1.5.1.apk",
-  "notes": "v1.5.1 - Stability & Migration Fix Release:\n• Database Migration Fix: Resolved version 20 to 21 startup crash and removed destructive fallback to permanently safeguard user data.\n• Dual-Tab Store Architecture: Separated store bills into 'Items' and 'Payment History' tabs.\n• Multi-Selection & Batch Record Deletion: Long-press records to edit, share, or batch delete.\n• Custom Partial Payments & Store Notes: Make custom partial payments with limit protection and save individual store memos.\n• Enhanced Notification Deep-Links & Daily 9 AM Reminders: Bulletproof deep-linking and morning digests."
+  "versionCode": 11,
+  "versionName": "1.5.2",
+  "downloadUrl": "https://github.com/StillFixing/PayLog/releases/download/v1.5.2/PayLog.v1.5.2.apk",
+  "notes": "v1.5.2 - UI Polish, Scale Visualizer & Multi-Select Fix Release:\n• Scale Visualizer Scaling: Recalibrated the Weighting Scale engine to fit perfectly inside the dashboard circular container with zero overflow.\n• Multi-Selection Blank Screen Fix: Resolved layout measurement constraints so store bill multi-selection and item lists display seamlessly.\n• Market Unit Calculation Rules: Refined flat-price calculation rules for gram and milliliter items.\n• Dropdown Menu Polish: Cleaned up profile menu container styles across light and dark themes.\n• Action Button Alignment: Fine-tuned bottom floating button offsets for 3-button and gesture navigation bars."
 }
