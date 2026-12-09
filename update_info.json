@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.2",
-  "downloadUrl": "https://github.com/StillFixing/PayLog/releases/download/v1.5.2/PayLog.v1.5.2.apk",
-  "notes": "v1.5.2 - UI Polish, Scale Visualizer & Multi-Select Fix Release:\n• Scale Visualizer Scaling: Recalibrated the Weighting Scale engine to fit perfectly inside the dashboard circular container with zero overflow.\n• Multi-Selection Blank Screen Fix: Resolved layout measurement constraints so store bill multi-selection and item lists display seamlessly.\n• Market Unit Calculation Rules: Refined flat-price calculation rules for gram and milliliter items.\n• Dropdown Menu Polish: Cleaned up profile menu container styles across light and dark themes.\n• Action Button Alignment: Fine-tuned bottom floating button offsets for 3-button and gesture navigation bars."
+  "versionCode": 12,
+  "versionName": "1.5.3",
+  "downloadUrl": "https://github.com/StillFixing/PayLog/releases/download/v1.5.3/PayLog.v1.5.3.apk",
+  "notes": "v1.5.3 - Bug Fix & Polish Release:\n• Recurring Bill Notification Fix: Deleting a recurring bill now correctly cancels any active system notifications and scheduled alarms.\n• Context-Aware Salary Architect Navigation: Automatically shows a Back button when navigated as a sub-flow, and a hamburger menu when opened from main tabs.\n• Slide Drawer Dashboard Fix: Clicking Dashboard in the side menu now always resets the tab pager to page 0 (Home) and pops all sub-screens instantly.\n• Dropdown Menu Polish: Resolved surface container styling artifacts across person profile menus."
 }
