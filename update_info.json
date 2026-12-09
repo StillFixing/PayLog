@@ -1,6 +1,6 @@
 {
   "versionCode": 12,
   "versionName": "1.5.3",
-  "downloadUrl": "https://github.com/StillFixing/PayLog/releases/download/v1.5.3/PayLog.v1.5.3.apk",
+  "downloadUrl": "https://github.com/StillFixing/PayLog/releases/download/v.1.5.3/PayLog.v.1.5.3.apk",
   "notes": "v1.5.3 - Bug Fix & Polish Release:\n• Recurring Bill Notification Fix: Deleting a recurring bill now correctly cancels any active system notifications and scheduled alarms.\n• Context-Aware Salary Architect Navigation: Automatically shows a Back button when navigated as a sub-flow, and a hamburger menu when opened from main tabs.\n• Slide Drawer Dashboard Fix: Clicking Dashboard in the side menu now always resets the tab pager to page 0 (Home) and pops all sub-screens instantly.\n• Dropdown Menu Polish: Resolved surface container styling artifacts across person profile menus."
 }
